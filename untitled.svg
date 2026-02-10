@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg width="1264pt" height="741pt" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1264 741">
+ <title>Figure 1</title>
+ <desc>
+Creator: GL2PS 1.4.2, (C) 1999-2020 C. Geuzaine
+For: Octave
+CreationDate: Tue Feb 10 14:35:39 2026
+</desc>
+ <defs/>
+ <polygon fill="#ffffff" points="0,0 1264,0 1264,741 0,741"/>
+ <g>
+  <polygon fill="#ffffff" shape-rendering="crispEdges" points="0,741 1264,741 1264,0 0,0"/>
+  <clipPath id="cp001264741">
+   <polygon points="0,741 1264,741 1264,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp001264741)">
+   <polygon fill="#ffffff" shape-rendering="crispEdges" points="164.359,659.778 1144.19,659.778 1144.19,55.5991 164.359,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,659.778 164.359,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="327.665,659.778 327.665,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="490.971,659.778 490.971,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="654.277,659.778 654.277,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="817.583,659.778 817.583,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="980.888,659.778 980.888,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="1144.19,659.778 1144.19,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,659.778 164.359,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,55.5991 164.359,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="327.665,659.778 327.665,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="327.665,55.5991 327.665,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="490.971,659.778 490.971,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="490.971,55.5991 490.971,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="654.277,659.778 654.277,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="654.277,55.5991 654.277,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="817.583,659.778 817.583,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="817.583,55.5991 817.583,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="980.888,659.778 980.888,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="980.888,55.5991 980.888,65.4004"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,659.778 1144.19,649.977"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,55.5991 1144.19,65.4004"/>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(161.359,675.281) rotate(-0,3,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 " y="-0">0</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(318.665,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">100</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(481.971,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">200</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(645.277,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">300</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(808.582,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">400</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(971.888,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">500</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(1135.19,675.281) rotate(-0,9,-8)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 12 " y="-0">600</text>
+   </g>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,659.778 1144.19,659.778"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,559.082 1144.19,559.082"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,458.385 1144.19,458.385"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,357.689 1144.19,357.689"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,256.992 1144.19,256.992"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,156.296 1144.19,156.296"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="butt" stroke-opacity="0.15" stroke-width="0.5" points="164.359,55.5991 1144.19,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,659.778 174.156,659.778"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,659.778 1134.4,659.778"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,559.082 174.156,559.082"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,559.082 1134.4,559.082"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,458.385 174.156,458.385"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,458.385 1134.4,458.385"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,357.689 174.156,357.689"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,357.689 1134.4,357.689"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,256.992 174.156,256.992"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,256.992 1134.4,256.992"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,156.296 174.156,156.296"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,156.296 1134.4,156.296"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="164.359,55.5991 174.156,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke="#262626" stroke-linecap="butt" stroke-width="0.5" points="1144.19,55.5991 1134.4,55.5991"/>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,663.778) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">14</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,563.082) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">16</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,462.385) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">18</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,361.689) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">20</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,260.992) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">22</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,160.296) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">24</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(147.36,59.5993) rotate(-0,12,-4)" font-weight="normal" font-size="10">
+    <text fill="rgb(38,38,38)" x="0 6 " y="-0">26</text>
+   </g>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="164.359,659.778 1144.19,659.778"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="164.359,55.5991 1144.19,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="164.359,659.778 164.359,55.5991"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="1144.19,659.778 1144.19,55.5991"/>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(588.277,45.5993) rotate(-0,66,0)" font-weight="bold" font-size="11">
+    <text fill="rgb(0,0,0)" x="0 7 13 19 25 31 35 38 44 51 58 64 68 72 79 85 89 92 99 106 109 113 116 126 " y="-1">Packet construction time</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(65.8602,357.689) rotate(-90,76.5,0)" font-weight="normal" font-size="11">
+    <text fill="rgb(38,38,38)" x="0 8 14 17 23 29 33 39 48 51 57 63 69 74 77 81 87 93 96 98 104 110 113 116 118 127 133 136 139 145 150 " y="-2">Datagram construction time [us]</text>
+   </g>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(611.777,691.281) rotate(-0,42.5,-11)" font-weight="normal" font-size="11">
+    <text fill="rgb(38,38,38)" x="0 8 14 17 23 29 33 39 48 51 56 58 63 69 72 75 82 " y="-2">Datagram size [B]</text>
+   </g>
+   <polyline fill="none" stroke-linejoin="round" stroke="#0000ff" stroke-linecap="butt" stroke-width="0.5" points="190.488,537.432 197.021,541.963 213.351,525.349 229.682,539.95 246.012,564.117 262.343,542.467 278.673,538.942 295.004,530.887 311.334,530.383 327.665,537.432 343.996,515.279 360.326,534.915 376.657,523.838 392.987,526.859 409.318,508.733 490.971,522.831 572.624,519.81 654.277,512.258 735.93,490.104 817.583,474.497 899.235,472.986 980.888,464.427 1062.54,446.805 1144.19,451.336"/>
+   <polyline fill="none" stroke-linejoin="round" stroke-dasharray="9,7" stroke="#ff0000" stroke-linecap="butt" stroke-width="0.5" points="190.488,609.934 197.021,590.801 213.351,566.634 229.682,583.752 246.012,564.117 262.343,566.13 278.673,559.585 295.004,526.355 311.334,498.664 327.665,500.174 343.996,475.504 360.326,490.608 376.657,443.281 392.987,470.972 409.318,486.077 490.971,440.26 572.624,418.106 654.277,358.696 735.93,322.445 817.583,280.152 899.235,261.02 980.888,208.658 1062.54,171.904 1144.19,135.149"/>
+  </g>
+  <clipPath id="cp001264741">
+   <polygon points="0,741 1264,741 1264,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp001264741)">
+   <polygon fill="#ffffff" shape-rendering="crispEdges" points="1067.21,92.3833 1136.2,92.3833 1136.2,63.5957 1067.21,63.5957"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="1067.21,92.3833 1136.2,92.3833"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="1067.21,63.5957 1136.2,63.5957"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="1067.21,92.3833 1067.21,63.5957"/>
+   <polyline fill="none" stroke-linejoin="miter" stroke-dasharray="16,0" stroke="#262626" stroke-linecap="square" stroke-width="0.5" points="1136.2,92.3833 1136.2,63.5957"/>
+   <polyline fill="none" stroke-linejoin="round" stroke="#0000ff" stroke-linecap="butt" stroke-width="0.5" points="1071.21,71.792 1091.2,71.792"/>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(1095.2,75.7922) rotate(-0,-0,-4)" font-weight="normal" font-size="9">
+    <text fill="rgb(0,0,0)" x="0 6 12 18 " y="-0">AEAD</text>
+   </g>
+   <polyline fill="none" stroke-linejoin="round" stroke-dasharray="9,7" stroke="#ff0000" stroke-linecap="butt" stroke-width="0.5" points="1071.21,84.187 1091.2,84.187"/>
+   <g xml:space="preserve" font-style="normal" font-family="FreeSans" transform="translate(1095.2,88.1868) rotate(-0,-0,-4)" font-weight="normal" font-size="9">
+    <text fill="rgb(0,0,0)" x="0 6 12 17 23 25 30 32 " y="-0">DTLS 1.3</text>
+   </g>
+  </g>
+ </g>
+</svg>
